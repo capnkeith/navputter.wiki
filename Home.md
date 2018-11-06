@@ -25,22 +25,26 @@ ST7735 library originally by Tobias Weis is Freeware
 This code is fairly flexible but currently customized for my environment:
 
 toolchain:
+
     * gcc avr with avrdude
 
 hardware:
+
     * Teensy++ 2.0 ( atmel usb1286 )
     * usbasp programmer
     
 setup source tree:
+
     git clone https://github.com/abcminiuser/lufa.git lufa
     cd lufa/Demos/Device/ClassDriver
     git clone https://github.com/capnkeith/navputter
     cd navputter
     
 building:
-    makw
 
-programming 
+    make
+
+programming: 
 
     make avrdude
 
