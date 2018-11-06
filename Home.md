@@ -34,6 +34,7 @@ hardware:
     * usbasp programmer
     
 setup source tree:
+For now and probably always it builds inside of the LUFA library in the ClassDriver directory:
 
     git clone https://github.com/abcminiuser/lufa.git lufa
     cd lufa/Demos/Device/ClassDriver
