@@ -22,25 +22,28 @@ minmea code by Kosma Moczek with his famous DWTFUwant license.
 
 ST7735 library originally by Tobias Weis is Freeware
 
+This code is fairly flexible but currently customized for my environment:
+
+toolchain:
+    * gcc avr with avrdude
+
+hardware:
+    * Teensy++ 2.0 ( atmel usb1286 )
+    * usbasp programmer
+    
 setup source tree:
-
     git clone https://github.com/abcminiuser/lufa.git lufa
-
     cd lufa/Demos/Device/ClassDriver
-
     git clone https://github.com/capnkeith/navputter
-
     cd navputter
     
 building:
-
-    make
+    makw
 
 programming 
 
     make avrdude
 
-Currently I am using a teensy 2.0++ for a dev board which seems just about perfect for someone that wants an NMEA gatway or signal converter or some such, but you should be able to change the makefile for just about any atmel avr with USB support.
 
 
 
