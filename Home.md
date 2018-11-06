@@ -17,8 +17,10 @@ All my code is free to use with no license whatsoever. However the following ope
 Contributor include:
 
 LUFA library by Dean Camera with MIT and commercial licenses
+
 minmea code by Kosma Moczek with his famous DWTFUwant license.
-ST7735 library originally bu Tobias Weis as Freeware
+
+ST7735 library originally by Tobias Weis is Freeware
 
 ---------------------------------------------------------------------
 
