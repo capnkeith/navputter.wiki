@@ -20,7 +20,7 @@ LUFA library by Dean Camera with MIT and commercial licenses
 
 minmea code by Kosma Moczek with his famous DWTFUwant license.
 
-ST7735 library originally by Tobias Weis is Freeware
+ST7735 library originally by Tobias Weis under MIT license.
 
 This code is fairly flexible but currently customized for my environment:
 
@@ -38,7 +38,7 @@ For now and probably always it builds inside of the LUFA library in the ClassDri
 
     git clone https://github.com/abcminiuser/lufa.git lufa
     cd lufa/Demos/Device/ClassDriver
-    git clone https://github.com/capnkeith/navputter
+    git clone https://github.com/capnkeith/navputter navputter
     cd navputter
     
 building:
